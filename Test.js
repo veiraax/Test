@@ -1,3 +1,3 @@
 function Test {
-    
+	print("toto")    
 }
